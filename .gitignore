@@ -1,24 +1,44 @@
-# Logs
-logs
+# =========================
+# Ubuntu / Linux System Files
+# =========================
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+*.swp
+
+# =========================
+# Python
+# =========================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environments
+venv/
+env/
+.env
+.venv
+
+# =========================
+# Data Science & Machine Learning
+# =========================
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Data and models (Avoid pushing large datasets to GitHub)
+*.csv
+*.dat
+*.out
 *.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-lerna-debug.log*
+datasets/
+models/
 
-node_modules
-dist
-dist-ssr
-*.local
-
-# Editor directories and files
-.vscode/*
-!.vscode/extensions.json
-.idea
-.DS_Store
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
+# =========================
+# IDEs and Editors
+# =========================
+.vscode/
+.idea/
